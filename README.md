@@ -14,12 +14,12 @@ x install jjui
 
 ## Code insight
 
-Total: **54,238** lines of code across **351** files in the top 5 languages.
+Total: **54,356** lines of code across **351** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 52,882 | 1,785 | 7,261 | 333 |
-| Toml | 957 | 54 | 79 | 3 |
+| Go | 52,968 | 1,787 | 7,272 | 333 |
+| Toml | 989 | 54 | 79 | 3 |
 | Nix | 188 | 3 | 21 | 11 |
 | Yaml | 88 | 0 | 12 | 3 |
 | Sh | 53 | 11 | 7 | 1 |
@@ -38,22 +38,22 @@ Total: **54,238** lines of code across **351** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,252 · **Forks**: 125 · **Open issues**: 389 · **Contributors**: 56
+- **Stars**: 2,252 · **Forks**: 125 · **Open issues**: 390 · **Contributors**: 56
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 277 · **Open PRs**: 7 · **Closed issues**: 352 · **Open issues**: 37 · **Commits**: 1576
+- **Releases**: 52 · **Merged PRs**: 277 · **Open PRs**: 3 · **Closed issues**: 353 · **Open issues**: 37 · **Commits**: 1578
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 5 | 2 | 5 | 2 | 0 |
-| last60d | 2026-10-01 | 3 | 10 | 6 | 10 | 6 | 0 |
-| 90d | 2026-09-01 | 5 | 18 | 6 | 16 | 9 | 0 |
-| last180d | 2026-06-03 | 8 | 33 | 7 | 34 | 17 | 0 |
-| 360d | 2025-12-05 | 20 | 152 | 7 | 131 | 27 | 0 |
-| last720d | 2024-12-10 | 52 | 276 | 7 | 350 | 37 | 1437 |
+| 30d | 2026-11-01 | 2 | 5 | 0 | 6 | 2 | 153 |
+| last60d | 2026-10-02 | 3 | 10 | 2 | 11 | 5 | 176 |
+| 90d | 2026-09-02 | 5 | 16 | 2 | 17 | 9 | 231 |
+| last180d | 2026-06-04 | 8 | 33 | 3 | 34 | 17 | 296 |
+| 360d | 2025-12-06 | 20 | 151 | 3 | 132 | 27 | 574 |
+| last720d | 2024-12-11 | 52 | 276 | 3 | 351 | 37 | 1421 |
 
 ## Release assets
 
@@ -68,7 +68,7 @@ Total: **54,238** lines of code across **351** files in the top 5 languages.
 
 ## Distribution status
 
-Reported by **23** distros on [repology.org](https://repology.org/project/jjui). **7** are ✅ on the latest upstream release, **16** are ⚠️ on an older version.
+Reported by **23** distros on [repology.org](https://repology.org/project/jjui). **8** are ✅ on the latest upstream release, **15** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -85,4 +85,4 @@ Install metadata for jjui lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:05:15Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:59:17Z._
