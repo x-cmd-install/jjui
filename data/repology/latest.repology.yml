@@ -163,9 +163,9 @@
   srcname: devel/jjui
   binname: jjui
   visiblename: devel/jjui
-  version: 0.10.13
+  version: 0.10.14
   origversion: null
-  status: outdated
+  status: newest
   summary: Text user interface for jj
   maintainers:
     - pkgsrc-users@netbsd.org
