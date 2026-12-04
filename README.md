@@ -14,12 +14,12 @@ x install jjui
 
 ## Code insight
 
-Total: **54,356** lines of code across **351** files in the top 5 languages.
+Total: **54,516** lines of code across **353** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 52,968 | 1,787 | 7,272 | 333 |
-| Toml | 989 | 54 | 79 | 3 |
+| Go | 53,109 | 1,801 | 7,291 | 335 |
+| Toml | 1,008 | 54 | 80 | 3 |
 | Nix | 188 | 3 | 21 | 11 |
 | Yaml | 88 | 0 | 12 | 3 |
 | Sh | 53 | 11 | 7 | 1 |
@@ -33,27 +33,27 @@ Total: **54,356** lines of code across **351** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.10.14` (2026-11-26)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-02
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 2,250 · **Forks**: 125 · **Open issues**: 390 · **Contributors**: 55
+- **Stars**: 2,250 · **Forks**: 124 · **Open issues**: 391 · **Contributors**: 55
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 277 · **Open PRs**: 3 · **Closed issues**: 353 · **Open issues**: 37 · **Commits**: 1578
+- **Releases**: 52 · **Merged PRs**: 277 · **Open PRs**: 3 · **Closed issues**: 353 · **Open issues**: 38 · **Commits**: 1580
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 2 | 5 | 0 | 6 | 2 | 153 |
-| last60d | 2026-10-03 | 3 | 9 | 2 | 11 | 5 | 176 |
-| 90d | 2026-09-03 | 5 | 16 | 2 | 17 | 9 | 231 |
-| last180d | 2026-06-05 | 8 | 32 | 3 | 34 | 17 | 296 |
-| 360d | 2025-12-07 | 20 | 149 | 3 | 132 | 27 | 573 |
-| last720d | 2024-12-12 | 52 | 276 | 3 | 351 | 37 | 1419 |
+| 30d | 2026-11-04 | 2 | 5 | 0 | 6 | 3 | 155 |
+| last60d | 2026-10-05 | 3 | 9 | 2 | 11 | 6 | 178 |
+| 90d | 2026-09-05 | 5 | 16 | 2 | 17 | 9 | 233 |
+| last180d | 2026-06-07 | 8 | 30 | 3 | 34 | 18 | 298 |
+| 360d | 2025-12-09 | 20 | 148 | 3 | 130 | 28 | 575 |
+| last720d | 2024-12-14 | 52 | 276 | 3 | 351 | 38 | 1420 |
 
 ## Release assets
 
@@ -66,16 +66,6 @@ Total: **54,356** lines of code across **351** files in the top 5 languages.
 | [jjui-0.10.14-windows-amd64.zip](https://github.com/idursun/jjui/releases/download/v0.10.14/jjui-0.10.14-windows-amd64.zip) | 8.6 MiB | `native/win/x64` |
 | [jjui-0.10.14-windows-arm64.zip](https://github.com/idursun/jjui/releases/download/v0.10.14/jjui-0.10.14-windows-arm64.zip) | 7.9 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **23** distros on [repology.org](https://repology.org/project/jjui). **8** are ✅ on the latest upstream release, **15** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.10.14` | ✅ latest |
-| Nix unstable | `0.10.14` | ✅ latest |
-| Void | `0.9.12` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for jjui lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `jjui` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -85,4 +75,4 @@ Install metadata for jjui lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:42:11Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:08:34Z._
