@@ -14,11 +14,11 @@ x install jjui
 
 ## Code insight
 
-Total: **54,625** lines of code across **354** files in the top 5 languages.
+Total: **55,659** lines of code across **356** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 53,208 | 1,814 | 7,310 | 336 |
+| Go | 54,242 | 1,947 | 7,454 | 338 |
 | Toml | 1,008 | 54 | 80 | 3 |
 | Nix | 188 | 3 | 21 | 11 |
 | Yaml | 88 | 0 | 12 | 3 |
@@ -33,27 +33,27 @@ Total: **54,625** lines of code across **354** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.10.14` (2026-11-26)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-05
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 2,251 · **Forks**: 125 · **Open issues**: 392 · **Contributors**: 55
+- **Stars**: 2,252 · **Forks**: 125 · **Open issues**: 392 · **Contributors**: 55
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 277 · **Open PRs**: 3 · **Closed issues**: 353 · **Open issues**: 39 · **Commits**: 1583
+- **Releases**: 52 · **Merged PRs**: 277 · **Open PRs**: 3 · **Closed issues**: 353 · **Open issues**: 39 · **Commits**: 1631
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 5 | 0 | 6 | 4 | 158 |
-| last60d | 2026-10-06 | 3 | 9 | 2 | 11 | 7 | 181 |
-| 90d | 2026-09-06 | 5 | 16 | 2 | 17 | 10 | 236 |
-| last180d | 2026-06-08 | 8 | 30 | 3 | 33 | 19 | 301 |
-| 360d | 2025-12-10 | 20 | 148 | 3 | 130 | 29 | 578 |
-| last720d | 2024-12-15 | 52 | 276 | 3 | 351 | 39 | 1420 |
+| 30d | 2026-11-06 | 2 | 5 | 0 | 6 | 4 | 0 |
+| last60d | 2026-10-07 | 3 | 9 | 2 | 11 | 7 | 0 |
+| 90d | 2026-09-07 | 5 | 16 | 2 | 17 | 10 | 0 |
+| last180d | 2026-06-09 | 8 | 30 | 3 | 32 | 19 | 0 |
+| 360d | 2025-12-11 | 20 | 145 | 3 | 130 | 29 | 0 |
+| last720d | 2024-12-16 | 52 | 276 | 3 | 351 | 39 | 1465 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for jjui lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:33:29Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:20:57Z._
