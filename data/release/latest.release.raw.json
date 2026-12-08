@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 8948360,
       "digest": "sha256:a7e9c5c0673d9e035ae422d95f8817c55593591c9cdd1bf79e03b44c884af071",
-      "download_count": 21,
+      "download_count": 26,
       "created_at": "2026-11-26T21:35:21Z",
       "updated_at": "2026-11-26T21:35:22Z",
       "browser_download_url": "https://github.com/idursun/jjui/releases/download/v0.10.14/jjui-0.10.14-darwin-amd64.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 8414399,
       "digest": "sha256:de236756a408a9ab20524df4b87ea90028df0423e4d40413a04d6569e1adc777",
-      "download_count": 140,
+      "download_count": 167,
       "created_at": "2026-11-26T21:35:18Z",
       "updated_at": "2026-11-26T21:35:19Z",
       "browser_download_url": "https://github.com/idursun/jjui/releases/download/v0.10.14/jjui-0.10.14-darwin-arm64.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 8907361,
       "digest": "sha256:9ba18912b31792387ea1b7cd71689d5f2bd69c9dd3010fd83907d4dfa3bf0654",
-      "download_count": 1126,
+      "download_count": 1356,
       "created_at": "2026-11-26T21:35:20Z",
       "updated_at": "2026-11-26T21:35:21Z",
       "browser_download_url": "https://github.com/idursun/jjui/releases/download/v0.10.14/jjui-0.10.14-linux-amd64.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 8132603,
       "digest": "sha256:b565615e2b55fd7c2551ad0108d3356387c907d57696b6f805e29fa1dd8e4475",
-      "download_count": 92,
+      "download_count": 109,
       "created_at": "2026-11-26T21:35:15Z",
       "updated_at": "2026-11-26T21:35:15Z",
       "browser_download_url": "https://github.com/idursun/jjui/releases/download/v0.10.14/jjui-0.10.14-linux-arm64.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 8999688,
       "digest": "sha256:3b3ede4590444b5ba0fd5cb418fdf5e3995d4fff7677bcca777616d0bf732f70",
-      "download_count": 321,
+      "download_count": 362,
       "created_at": "2026-11-26T21:35:21Z",
       "updated_at": "2026-11-26T21:35:21Z",
       "browser_download_url": "https://github.com/idursun/jjui/releases/download/v0.10.14/jjui-0.10.14-windows-amd64.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 8231673,
       "digest": "sha256:dcad3be61a89e71e96383090187563879dc54e18be340773d20bd036e355bee8",
-      "download_count": 77,
+      "download_count": 83,
       "created_at": "2026-11-26T21:35:15Z",
       "updated_at": "2026-11-26T21:35:16Z",
       "browser_download_url": "https://github.com/idursun/jjui/releases/download/v0.10.14/jjui-0.10.14-windows-arm64.zip"
