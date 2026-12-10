@@ -49,7 +49,7 @@
   binname: jjui
   visiblename: devel/jjui
   version: 0.10.13
-  origversion: null
+  origversion: 0.10.13_1
   status: outdated
   summary: Terminal user interface for Jujutsu
   maintainers:
@@ -103,6 +103,18 @@
   srcname: jjui
   visiblename: jjui
   version: 0.10.6
+  origversion: null
+  status: outdated
+  summary: TUI for Jujutsu VCS
+  maintainers:
+    - happy.plan4249@valkor.net
+    - chocholaty.david@protonmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: jjui
+  visiblename: jjui
+  version: 0.10.13
   origversion: null
   status: outdated
   summary: TUI for Jujutsu VCS
@@ -184,9 +196,9 @@
   srcname: jjui
   binname: jjui
   visiblename: jjui
-  version: 0.10.13
-  origversion: 0.10.13-1.fcrawhide
-  status: outdated
+  version: 0.10.14
+  origversion: 0.10.14-1.fcrawhide
+  status: newest
   summary: Terminal user interface for Jujutsu
   maintainers:
     - maxim@ammix.dev
@@ -198,9 +210,9 @@
   srcname: jjui
   binname: jjui
   visiblename: jjui
-  version: 0.10.13
-  origversion: 0.10.13-1.fcrawhide
-  status: outdated
+  version: 0.10.14
+  origversion: 0.10.14-1.fcrawhide
+  status: newest
   summary: Terminal user interface for Jujutsu
   maintainers:
     - maxim@ammix.dev
@@ -212,9 +224,9 @@
   srcname: jjui
   binname: jjui-debuginfo
   visiblename: jjui-debuginfo
-  version: 0.10.13
-  origversion: 0.10.13-1.fcrawhide
-  status: outdated
+  version: 0.10.14
+  origversion: 0.10.14-1.fcrawhide
+  status: newest
   summary: Debug information for package jjui
   maintainers:
     - maxim@ammix.dev
@@ -226,9 +238,9 @@
   srcname: jjui
   binname: jjui-debuginfo
   visiblename: jjui-debuginfo
-  version: 0.10.13
-  origversion: 0.10.13-1.fcrawhide
-  status: outdated
+  version: 0.10.14
+  origversion: 0.10.14-1.fcrawhide
+  status: newest
   summary: Debug information for package jjui
   maintainers:
     - maxim@ammix.dev
@@ -240,9 +252,9 @@
   srcname: jjui
   binname: jjui-debugsource
   visiblename: jjui-debugsource
-  version: 0.10.13
-  origversion: 0.10.13-1.fcrawhide
-  status: outdated
+  version: 0.10.14
+  origversion: 0.10.14-1.fcrawhide
+  status: newest
   summary: Debug sources for package jjui
   maintainers:
     - maxim@ammix.dev
@@ -254,9 +266,9 @@
   srcname: jjui
   binname: jjui-debugsource
   visiblename: jjui-debugsource
-  version: 0.10.13
-  origversion: 0.10.13-1.fcrawhide
-  status: outdated
+  version: 0.10.14
+  origversion: 0.10.14-1.fcrawhide
+  status: newest
   summary: Debug sources for package jjui
   maintainers:
     - maxim@ammix.dev
