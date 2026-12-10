@@ -38,22 +38,22 @@ x install jjui
 
 ## 流行度
 
-- **Star**: 2,257 · **Fork**: 125 · **开放 issue**: 393 · **贡献者**: 55
+- **Star**: 2,258 · **Fork**: 125 · **开放 issue**: 394 · **贡献者**: 55
 
 ## 累计统计
 
-- **发布数**: 52 · **已合并 PR**: 277 · **开放 PR**: 3 · **已关闭 issue**: 353 · **开放 issue**: 40 · **提交数**: 1681
+- **发布数**: 52 · **已合并 PR**: 277 · **开放 PR**: 3 · **已关闭 issue**: 353 · **开放 issue**: 41 · **提交数**: 1681
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 2 | 5 | 0 | 5 | 4 | 187 |
-| last60d | 2026-10-10 | 3 | 8 | 2 | 10 | 8 | 279 |
-| 90d | 2026-09-10 | 4 | 14 | 2 | 15 | 11 | 314 |
-| last180d | 2026-06-12 | 8 | 30 | 3 | 31 | 20 | 389 |
-| 360d | 2025-12-14 | 19 | 141 | 3 | 128 | 30 | 663 |
-| last720d | 2024-12-19 | 52 | 276 | 3 | 350 | 40 | 1499 |
+| 30d | 2026-11-10 | 2 | 5 | 0 | 5 | 5 | 187 |
+| last60d | 2026-10-11 | 3 | 8 | 2 | 10 | 9 | 279 |
+| 90d | 2026-09-11 | 4 | 14 | 2 | 13 | 12 | 314 |
+| last180d | 2026-06-13 | 8 | 30 | 3 | 30 | 21 | 389 |
+| 360d | 2025-12-15 | 19 | 140 | 3 | 128 | 31 | 663 |
+| last720d | 2024-12-20 | 51 | 276 | 3 | 349 | 41 | 1485 |
 
 ## Release 资产
 
@@ -66,6 +66,16 @@ x install jjui
 | [jjui-0.10.14-windows-amd64.zip](https://github.com/idursun/jjui/releases/download/v0.10.14/jjui-0.10.14-windows-amd64.zip) | 8.6 MiB | `native/win/x64` |
 | [jjui-0.10.14-windows-arm64.zip](https://github.com/idursun/jjui/releases/download/v0.10.14/jjui-0.10.14-windows-arm64.zip) | 7.9 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/jjui) 上共有 **24** 个发行版报告此项目。**14** 个 ✅ 已是最新上游版本，**10** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.10.14` | ✅ latest |
+| Nix unstable | `0.10.14` | ✅ latest |
+| Void | `0.9.12` | ⚠️ outdated |
+
 ## 改进这些数据
 
 jjui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `jjui` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -75,4 +85,4 @@ jjui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T11:08:55Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T14:21:04Z._
