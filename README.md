@@ -48,12 +48,12 @@ Total: **56,072** lines of code across **361** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 3 | 1 | 7 | 3 | 144 |
-| last60d | 2026-10-14 | 3 | 6 | 3 | 12 | 5 | 274 |
-| 90d | 2026-09-14 | 4 | 11 | 3 | 16 | 8 | 305 |
-| last180d | 2026-06-16 | 8 | 30 | 4 | 33 | 17 | 382 |
-| 360d | 2025-12-18 | 19 | 134 | 4 | 128 | 25 | 657 |
-| last720d | 2024-12-23 | 51 | 275 | 4 | 354 | 36 | 1485 |
+| 30d | 2026-11-14 | 1 | 3 | 1 | 7 | 3 | 144 |
+| last60d | 2026-10-15 | 3 | 6 | 3 | 12 | 5 | 274 |
+| 90d | 2026-09-15 | 4 | 11 | 3 | 15 | 7 | 305 |
+| last180d | 2026-06-17 | 8 | 30 | 4 | 33 | 17 | 382 |
+| 360d | 2025-12-19 | 19 | 133 | 4 | 127 | 25 | 657 |
+| last720d | 2024-12-24 | 51 | 275 | 4 | 354 | 36 | 1485 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for jjui lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:19:29Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:11:26Z._
