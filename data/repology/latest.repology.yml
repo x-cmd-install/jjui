@@ -164,7 +164,7 @@
   binname: jjui
   visiblename: devel/jjui
   version: 0.10.10
-  origversion: 0.10.10nb2
+  origversion: 0.10.10nb3
   status: outdated
   summary: Text user interface for jj
   maintainers:
@@ -176,7 +176,7 @@
   binname: jjui
   visiblename: devel/jjui
   version: 0.10.14
-  origversion: null
+  origversion: 0.10.14nb1
   status: newest
   summary: Text user interface for jj
   maintainers:
