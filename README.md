@@ -14,12 +14,12 @@ x install jjui
 
 ## Code insight
 
-Total: **57,018** lines of code across **364** files in the top 5 languages.
+Total: **57,051** lines of code across **364** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 56,134 | 2,047 | 7,697 | 346 |
-| Toml | 475 | 55 | 56 | 3 |
+| Go | 56,162 | 2,054 | 7,709 | 346 |
+| Toml | 480 | 55 | 57 | 3 |
 | Nix | 188 | 3 | 21 | 11 |
 | Yaml | 88 | 0 | 12 | 3 |
 | Sh | 63 | 12 | 8 | 1 |
@@ -33,27 +33,27 @@ Total: **57,018** lines of code across **364** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.10.14` (2026-11-26)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-17
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 2,262 · **Forks**: 127 · **Open issues**: 394 · **Contributors**: 56
+- **Stars**: 2,263 · **Forks**: 127 · **Open issues**: 395 · **Contributors**: 56
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 278 · **Open PRs**: 3 · **Closed issues**: 369 · **Open issues**: 25 · **Commits**: 1715
+- **Releases**: 52 · **Merged PRs**: 278 · **Open PRs**: 2 · **Closed issues**: 370 · **Open issues**: 25 · **Commits**: 1724
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 4 | 0 | 8 | 2 | 175 |
-| last60d | 2026-10-17 | 3 | 7 | 2 | 11 | 3 | 305 |
-| 90d | 2026-09-17 | 4 | 12 | 2 | 18 | 4 | 336 |
-| last180d | 2026-06-19 | 8 | 30 | 3 | 37 | 12 | 413 |
-| 360d | 2025-12-21 | 19 | 133 | 3 | 135 | 17 | 688 |
-| last720d | 2024-12-26 | 51 | 276 | 3 | 365 | 25 | 1516 |
+| 30d | 2026-11-18 | 1 | 3 | 0 | 8 | 2 | 184 |
+| last60d | 2026-10-19 | 2 | 7 | 0 | 12 | 3 | 314 |
+| 90d | 2026-09-19 | 4 | 12 | 1 | 19 | 4 | 345 |
+| last180d | 2026-06-21 | 8 | 30 | 2 | 37 | 12 | 422 |
+| 360d | 2025-12-23 | 19 | 131 | 2 | 135 | 17 | 697 |
+| last720d | 2024-12-28 | 51 | 276 | 2 | 366 | 25 | 1525 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for jjui lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:51:30Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:07:32Z._
