@@ -38,7 +38,7 @@ Total: **57,051** lines of code across **364** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,263 · **Forks**: 127 · **Open issues**: 395 · **Contributors**: 56
+- **Stars**: 2,265 · **Forks**: 127 · **Open issues**: 395 · **Contributors**: 56
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **57,051** lines of code across **364** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 3 | 0 | 7 | 2 | 184 |
-| last60d | 2026-10-20 | 2 | 7 | 0 | 11 | 3 | 314 |
-| 90d | 2026-09-20 | 4 | 12 | 1 | 19 | 4 | 345 |
-| last180d | 2026-06-22 | 8 | 30 | 2 | 37 | 12 | 422 |
-| 360d | 2025-12-24 | 19 | 131 | 2 | 134 | 17 | 697 |
-| last720d | 2024-12-29 | 51 | 276 | 2 | 366 | 25 | 1525 |
+| 30d | 2026-11-20 | 1 | 3 | 0 | 7 | 2 | 184 |
+| last60d | 2026-10-21 | 2 | 7 | 0 | 11 | 3 | 314 |
+| 90d | 2026-09-21 | 4 | 12 | 1 | 19 | 4 | 345 |
+| last180d | 2026-06-23 | 8 | 30 | 2 | 37 | 12 | 422 |
+| 360d | 2025-12-25 | 19 | 131 | 2 | 134 | 17 | 697 |
+| last720d | 2024-12-30 | 51 | 276 | 2 | 366 | 25 | 1525 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for jjui lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T04:58:48Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:53:08Z._
