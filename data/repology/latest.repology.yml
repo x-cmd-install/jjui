@@ -28,7 +28,7 @@
   binname: jjui
   visiblename: jjui
   version: 0.10.13
-  origversion: 0.10.13-r0
+  origversion: 0.10.13-r1
   status: outdated
   summary: TUI for Jujutsu VCS framework
   licenses:
@@ -39,7 +39,7 @@
   binname: jjui-doc
   visiblename: jjui-doc
   version: 0.10.13
-  origversion: 0.10.13-r0
+  origversion: 0.10.13-r1
   status: outdated
   summary: TUI for Jujutsu VCS framework (documentation)
   licenses:
@@ -276,6 +276,30 @@
     - MIT AND BSD-3-Clause
   categories:
     - Development/Debug
+- repo: vaur
+  srcname: jjui
+  binname: jjui
+  visiblename: jjui
+  version: 0.10.14
+  origversion: 0.10.14-1
+  status: newest
+  summary: TUI designed for interacting with the Jujutsu version control system
+  maintainers:
+    - alerque@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: jjui-bin
+  binname: jjui-bin
+  visiblename: jjui-bin
+  version: 0.10.14
+  origversion: 0.10.14-1
+  status: newest
+  summary: Text User Interface (TUI) designed for interacting with the Jujutsu version control system.
+  maintainers:
+    - teddyhuang-00@aur
+  licenses:
+    - MIT
 - repo: void_x86_64
   subrepo: x86_64
   srcname: jjui
