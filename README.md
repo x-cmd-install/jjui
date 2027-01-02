@@ -38,7 +38,7 @@ Total: **57,237** lines of code across **367** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,267 · **Forks**: 129 · **Open issues**: 397 · **Contributors**: 58
+- **Stars**: 2,268 · **Forks**: 129 · **Open issues**: 397 · **Contributors**: 58
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **57,237** lines of code across **367** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 3 | 0 | 5 | 2 | 153 |
-| last60d | 2026-11-02 | 2 | 8 | 0 | 11 | 4 | 310 |
-| 90d | 2026-10-03 | 3 | 12 | 1 | 18 | 5 | 331 |
-| last180d | 2026-07-05 | 6 | 30 | 2 | 35 | 12 | 419 |
-| 360d | 2026-01-06 | 19 | 131 | 2 | 133 | 18 | 703 |
-| last720d | 2025-01-11 | 51 | 278 | 2 | 367 | 26 | 1534 |
+| 30d | 2026-12-03 | 0 | 3 | 0 | 4 | 2 | 153 |
+| last60d | 2026-11-03 | 2 | 8 | 0 | 11 | 4 | 310 |
+| 90d | 2026-10-04 | 3 | 12 | 1 | 18 | 5 | 331 |
+| last180d | 2026-07-06 | 6 | 30 | 2 | 35 | 12 | 419 |
+| 360d | 2026-01-07 | 19 | 131 | 2 | 133 | 18 | 703 |
+| last720d | 2025-01-12 | 51 | 278 | 2 | 367 | 26 | 1534 |
 
 ## Release assets
 
@@ -66,16 +66,6 @@ Total: **57,237** lines of code across **367** files in the top 5 languages.
 | [jjui-0.10.14-windows-amd64.zip](https://github.com/idursun/jjui/releases/download/v0.10.14/jjui-0.10.14-windows-amd64.zip) | 8.6 MiB | `native/win/x64` |
 | [jjui-0.10.14-windows-arm64.zip](https://github.com/idursun/jjui/releases/download/v0.10.14/jjui-0.10.14-windows-arm64.zip) | 7.9 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **26** distros on [repology.org](https://repology.org/project/jjui). **16** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.10.14` | ✅ latest |
-| Nix unstable | `0.10.14` | ✅ latest |
-| Void | `0.9.12` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for jjui lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `jjui` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -85,4 +75,4 @@ Install metadata for jjui lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:38:36Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:56:12Z._
